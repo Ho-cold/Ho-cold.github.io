@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="魏荣含的个人主页" />
+  <title>魏荣含 | Personal Homepage</title>
+  <style>
+    :root {
+      --text: #1f2937;
+      --muted: #667085;
+      --line: #e5e7eb;
+      --accent: #1f4f8f;
+      --bg: #ffffff;
+      --soft: #f7f9fc;
+      --max-width: 900px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      background: var(--bg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      width: min(calc(100% - 36px), var(--max-width));
+      margin: 0 auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.96);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav {
+      min-height: 62px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand { font-weight: 700; color: var(--text); }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      font-size: 14px;
+    }
+
+    .hero {
+      padding: 88px 0 64px;
+      background: linear-gradient(180deg, var(--soft), #ffffff);
+    }
+
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(38px, 7vw, 64px);
+      line-height: 1.15;
+      letter-spacing: -1px;
+    }
+
+    .subtitle {
+      margin: 0;
+      max-width: 700px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .hero-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 26px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 10px 16px;
+      border: 1px solid var(--accent);
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    .button.primary {
+      color: #ffffff;
+      background: var(--accent);
+    }
+
+    section { padding: 54px 0; }
+    section + section { border-top: 1px solid var(--line); }
+
+    h2 {
+      margin: 0 0 24px;
+      font-size: 27px;
+    }
+
+    h3 { margin: 0 0 6px; font-size: 18px; }
+
+    .muted { color: var(--muted); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #ffffff;
+    }
+
+    .card p { margin: 8px 0 0; }
+
+    .timeline-item { margin-bottom: 24px; }
+    .timeline-item:last-child { margin-bottom: 0; }
+
+    ul { padding-left: 20px; }
+
+    footer {
+      padding: 30px 0 48px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 680px) {
+      .nav-links { display: none; }
+      .hero { padding-top: 64px; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="brand" href="#top">魏荣含</a>
+        <div class="nav-links">
+          <a href="#about">简介</a>
+          <a href="#education">教育</a>
+          <a href="#projects">项目</a>
+          <a href="#honors">荣誉</a>
+          <a href="#contact">联系</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="container">
+        <h1>魏荣含</h1>
+        <p class="subtitle">
+          北京邮电大学国际学院电信工程及管理专业本科生，关注通信工程、软件开发与智能硬件。
+        </p>
+        <div class="hero-links">
+          <!-- 将 YOUR_GITHUB_USERNAME 替换成你的 GitHub 用户名 -->
+          <a class="button primary" href="https://github.com/Ho-cold" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="button" href="mailto:2022213067@bupt.cn">Email</a>
+          <!-- 后续上传 PDF 简历后，可改成 href="resume.pdf" -->
+          <a class="button" href="#">CV（后续添加）</a>
+        </div>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="container">
+        <h2>个人简介</h2>
+        <p>
+          我注重理论学习与工程实践，具有通信、嵌入式系统和软件开发方面的学习经历。
+          目前正在持续完善科研与项目经验，本页面也将随个人进展不断更新。
+        </p>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <h2>教育背景</h2>
+        <div class="timeline-item">
+          <h3>北京邮电大学国际学院</h3>
+          <div class="muted">电信工程及管理专业 · 本科</div>
+          <p>GPA：3.62 / 4.00 · 专业排名：53 / 316</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2>项目经历</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>FinGenius 财务账单 App</h3>
+            <p class="muted">Java · JavaFX · AI 接口</p>
+            <p>支持中英文切换、日常记账、自动分类、预算分析与个性化理财建议。</p>
+          </article>
+
+          <article class="card">
+            <h3>基于 STM32 的平衡小车</h3>
+            <p class="muted">STM32 · FreeRTOS</p>
+            <p>实现两轮小车实时自平衡、避障与基础安全机制。</p>
+          </article>
+
+          <article class="card">
+            <h3>算术逻辑设计与质数检验</h3>
+            <p class="muted">VHDL · DE10-LITE</p>
+            <p>设计算术逻辑单元，并在 FPGA 开发板上实现质数检测算法。</p>
+          </article>
+
+          <article class="card">
+            <h3>智能家居硬件</h3>
+            <p class="muted">Arduino</p>
+            <p>实现灯光、温控和智能密码门等设备的基础控制功能。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="honors">
+      <div class="container">
+        <h2>获奖与荣誉</h2>
+        <ul>
+          <li>第十六届全国大学生数学竞赛三等奖</li>
+          <li>全国大学生英语竞赛三等奖（2023、2024）</li>
+          <li>北京邮电大学校级奖学金（2023、2024）</li>
+          <li>北京邮电大学优秀共青团员（2024、2025）</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>联系方式</h2>
+        <p>
+          Email：<a href="mailto:2022213067@bupt.cn">2022213067@bupt.cn</a>
+        </p>
+        <p class="muted">为保护隐私，建议不要在公开主页展示手机号和微信号。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Wei Ronghan. Built with GitHub Pages.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
