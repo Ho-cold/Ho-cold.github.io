@@ -1,264 +1,360 @@
+
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="魏荣含的个人主页" />
-  <title>魏荣含 | Personal Homepage</title>
-  <style>
-    :root {
-      --text: #1f2937;
-      --muted: #667085;
-      --line: #e5e7eb;
-      --accent: #1f4f8f;
-      --bg: #ffffff;
-      --soft: #f7f9fc;
-      --max-width: 900px;
-    }
-
-    * { box-sizing: border-box; }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      margin: 0;
-      color: var(--text);
-      background: var(--bg);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
-        "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
-      line-height: 1.7;
-    }
-
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-
-    .container {
-      width: min(calc(100% - 36px), var(--max-width));
-      margin: 0 auto;
-    }
-
-    header {
-      border-bottom: 1px solid var(--line);
-      background: rgba(255, 255, 255, 0.96);
-      position: sticky;
-      top: 0;
-      z-index: 10;
-    }
-
-    nav {
-      min-height: 62px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-    }
-
-    .brand { font-weight: 700; color: var(--text); }
-
-    .nav-links {
-      display: flex;
-      gap: 20px;
-      font-size: 14px;
-    }
-
-    .hero {
-      padding: 88px 0 64px;
-      background: linear-gradient(180deg, var(--soft), #ffffff);
-    }
-
-    .hero h1 {
-      margin: 0 0 12px;
-      font-size: clamp(38px, 7vw, 64px);
-      line-height: 1.15;
-      letter-spacing: -1px;
-    }
-
-    .subtitle {
-      margin: 0;
-      max-width: 700px;
-      color: var(--muted);
-      font-size: 18px;
-    }
-
-    .hero-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      margin-top: 26px;
-    }
-
-    .button {
-      display: inline-block;
-      padding: 10px 16px;
-      border: 1px solid var(--accent);
-      border-radius: 8px;
-      font-size: 14px;
-    }
-
-    .button.primary {
-      color: #ffffff;
-      background: var(--accent);
-    }
-
-    section { padding: 54px 0; }
-    section + section { border-top: 1px solid var(--line); }
-
-    h2 {
-      margin: 0 0 24px;
-      font-size: 27px;
-    }
-
-    h3 { margin: 0 0 6px; font-size: 18px; }
-
-    .muted { color: var(--muted); }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
-    }
-
-    .card {
-      padding: 20px;
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      background: #ffffff;
-    }
-
-    .card p { margin: 8px 0 0; }
-
-    .timeline-item { margin-bottom: 24px; }
-    .timeline-item:last-child { margin-bottom: 0; }
-
-    ul { padding-left: 20px; }
-
-    footer {
-      padding: 30px 0 48px;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    @media (max-width: 680px) {
-      .nav-links { display: none; }
-      .hero { padding-top: 64px; }
-      .grid { grid-template-columns: 1fr; }
-    }
-  </style>
+  <meta name="description" content="魏荣含的个人学术主页，展示教育背景、项目、荣誉、经历与近期动态" />
+  <meta name="theme-color" content="#5d7f9f" />
+  <title>魏荣含 | 个人主页</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
-  <header>
-    <div class="container">
-      <nav>
-        <a class="brand" href="#top">魏荣含</a>
-        <div class="nav-links">
-          <a href="#about">简介</a>
-          <a href="#education">教育</a>
-          <a href="#projects">项目</a>
-          <a href="#honors">荣誉</a>
-          <a href="#contact">联系</a>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="#about">
+          <span class="brand-mark">WR</span>
+          <span>Ronghan Wei</span>
+        </a>
+
+        <nav class="nav-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#honors">Honors</a>
+          <a href="#work">Work</a>
+          <a href="#campus">Campus</a>
+          <a href="#news">News</a>
+          <a href="resume-zh.docx" download>CV</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="about">
+        <div class="container hero-grid">
+          <aside class="profile-column">
+            <img
+              class="profile-photo"
+              src="profile.jpg"
+              alt="魏荣含的个人照片"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+            />
+            <div class="profile-fallback">
+              将个人照片命名为<br />
+              <strong>profile.jpg</strong><br />
+              放在网站根目录
+            </div>
+
+            <h2 class="profile-name">魏荣含</h2>
+            <div class="profile-role">2026级 · 信息与通信工程硕士</div>
+            <div class="profile-school">北京邮电大学</div>
+
+            <div class="social-row">
+              <a class="icon-link" href="mailto:weironghan2005@qq.com" title="Email">✉</a>
+              <a class="icon-link" href="https://github.com/Ho-cold" target="_blank" rel="noreferrer" title="GitHub">GH</a>
+              <a class="icon-link" href="resume-zh.docx" download title="下载简历">CV</a>
+            </div>
+          </aside>
+
+          <div class="hero-content">
+            <div class="eyebrow">Hello, welcome to my homepage</div>
+            <h1>About <span>Me</span></h1>
+            <p class="lead">
+              我本科就读于北京邮电大学国际学院电信工程及管理专业，2026年起进入信息与通信工程学院继续学习。
+              我的项目经历涵盖通信系统建模、深度学习均衡、桌面软件开发和嵌入式系统设计。
+              这个主页用于记录我的学习轨迹、项目成果、荣誉经历以及近期动态。
+            </p>
+
+            <div class="about-education">
+              <div class="about-subheading">
+                <span>Education</span>
+                <small>教育背景</small>
+              </div>
+
+              <article class="education-mini-card">
+                <div class="education-mini-date">2026 —</div>
+                <div>
+                  <h3>北京邮电大学 · 信息与通信工程学院</h3>
+                  <p>信息与通信工程专业 · 硕士研究生</p>
+                </div>
+              </article>
+
+              <article class="education-mini-card">
+                <div class="education-mini-date">2022 — 2026</div>
+                <div>
+                  <h3>北京邮电大学 · 国际学院</h3>
+                  <p>电信工程及管理专业 · 本科 · GPA 3.65/4.00 · 一等荣誉学位</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="hero-actions">
+              <a class="button primary" href="#projects">查看项目</a>
+              <a class="button" href="resume-zh.docx" download>下载中文简历</a>
+              <a class="button" href="mailto:weironghan2005@qq.com">联系我</a>
+            </div>
+          </div>
         </div>
-      </nav>
-    </div>
-  </header>
+      </section>
 
-  <main id="top">
-    <div class="hero">
-      <div class="container">
-        <h1>魏荣含</h1>
-        <p class="subtitle">
-          北京邮电大学国际学院电信工程及管理专业本科生，关注通信工程、软件开发与智能硬件。
-        </p>
-        <div class="hero-links">
-          <!-- 将 YOUR_GITHUB_USERNAME 替换成你的 GitHub 用户名 -->
-          <a class="button primary" href="https://github.com/Ho-cold" target="_blank" rel="noreferrer">GitHub</a>
-          <a class="button" href="mailto:2022213067@bupt.cn">Email</a>
-          <!-- 后续上传 PDF 简历后，可改成 href="resume.pdf" -->
-          <a class="button" href="#">CV（后续添加）</a>
+      <section class="section section-soft" id="projects">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Projects</h2>
+            <p>主要项目经历与实践内容</p>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card">
+              <span class="project-tag">MATLAB · OFDM · Deep Learning</span>
+              <h3>太赫兹OFDM通信系统</h3>
+              <p>
+                搭建太赫兹信道模型与端到端OFDM链路，并设计深度学习均衡器，
+                用于补偿频率选择性衰落、相位噪声与非线性失真。
+              </p>
+            </article>
+
+            <article class="project-card">
+              <span class="project-tag">Java · JavaFX · AI</span>
+              <h3>FinGenius财务管理应用</h3>
+              <p>
+                开发桌面端个人财务应用，支持日常记账、AI交易分类、
+                预算分析与个性化财务建议。
+              </p>
+            </article>
+
+            <article class="project-card">
+              <span class="project-tag">STM32 · FreeRTOS</span>
+              <h3>两轮平衡小车</h3>
+              <p>
+                实现实时平衡控制、避障及安全保护机制，
+                完成嵌入式系统中的软硬件协同设计。
+              </p>
+            </article>
+
+            <article class="project-card">
+              <span class="project-tag">Arduino · Smart Hardware</span>
+              <h3>智能家居硬件系统</h3>
+              <p>
+                使用Arduino IDE完成灯光控制、温度控制和智能密码门等设备的编程与功能集成。
+              </p>
+            </article>
+          </div>
         </div>
-      </div>
-    </div>
+      </section>
 
-    <section id="about">
-      <div class="container">
-        <h2>个人简介</h2>
-        <p>
-          我注重理论学习与工程实践，具有通信、嵌入式系统和软件开发方面的学习经历。
-          目前正在持续完善科研与项目经验，本页面也将随个人进展不断更新。
-        </p>
-      </div>
-    </section>
+      <section class="section" id="honors">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Honors</h2>
+            <p>学习阶段获得的主要荣誉与奖项</p>
+          </div>
 
-    <section id="education">
-      <div class="container">
-        <h2>教育背景</h2>
-        <div class="timeline-item">
-          <h3>北京邮电大学国际学院</h3>
-          <div class="muted">电信工程及管理专业 · 本科</div>
-          <p>GPA：3.62 / 4.00 · 专业排名：53 / 316</p>
+          <div class="honors-grid">
+            <article class="honor-card">
+              <div class="honor-year">2025</div>
+              <div>
+                <h3>国家奖学金</h3>
+                <p>国家级综合荣誉</p>
+              </div>
+            </article>
+
+            <article class="honor-card">
+              <div class="honor-year">2024–25</div>
+              <div>
+                <h3>北京邮电大学优秀共青团员</h3>
+                <p>连续两年获得校级荣誉</p>
+              </div>
+            </article>
+
+            <article class="honor-card">
+              <div class="honor-year">2024</div>
+              <div>
+                <h3>第十六届全国大学生数学竞赛三等奖</h3>
+                <p>全国大学生数学竞赛</p>
+              </div>
+            </article>
+
+            <article class="honor-card">
+              <div class="honor-year">2023–24</div>
+              <div>
+                <h3>北京邮电大学校级奖学金</h3>
+                <p>连续两年获得校级奖学金</p>
+              </div>
+            </article>
+
+            <article class="honor-card">
+              <div class="honor-year">2023–24</div>
+              <div>
+                <h3>全国大学生英语竞赛三等奖</h3>
+                <p>连续两年获奖</p>
+              </div>
+            </article>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="projects">
-      <div class="container">
-        <h2>项目经历</h2>
-        <div class="grid">
-          <article class="card">
-            <h3>FinGenius 财务账单 App</h3>
-            <p class="muted">Java · JavaFX · AI 接口</p>
-            <p>支持中英文切换、日常记账、自动分类、预算分析与个性化理财建议。</p>
-          </article>
+      <section class="section section-soft" id="work">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Work Experience</h2>
+            <p>专业实习与工程实践经历</p>
+          </div>
 
-          <article class="card">
-            <h3>基于 STM32 的平衡小车</h3>
-            <p class="muted">STM32 · FreeRTOS</p>
-            <p>实现两轮小车实时自平衡、避障与基础安全机制。</p>
-          </article>
+          <article class="work-card">
+            <div class="work-card-header">
+              <div>
+                <div class="work-date">2026.01.12 — 2026.01.30</div>
+                <h3>北京中兴协力实验室 · 专业实习</h3>
+                <p class="work-meta">角色：质量总监 · 共12个实习日</p>
+              </div>
+              <span class="role-pill">Quality Director</span>
+            </div>
 
-          <article class="card">
-            <h3>算术逻辑设计与质数检验</h3>
-            <p class="muted">VHDL · DE10-LITE</p>
-            <p>设计算术逻辑单元，并在 FPGA 开发板上实现质数检测算法。</p>
-          </article>
+            <p class="work-intro">
+              本次专业实习分为两个阶段。作为质量总监，我负责实习过程中的质量检查、
+              任务进度跟踪与成果审核。整个实习进度顺利，所有预定任务均按时、高质量完成。
+            </p>
 
-          <article class="card">
-            <h3>智能家居硬件</h3>
-            <p class="muted">Arduino</p>
-            <p>实现灯光、温控和智能密码门等设备的基础控制功能。</p>
+            <div class="phase-grid">
+              <section class="phase-card">
+                <div class="phase-index">01</div>
+                <div>
+                  <div class="phase-date">2026.01.13 — 01.16</div>
+                  <h4>LTE网络现场道路测试与问题分析</h4>
+                  <p>
+                    在北京邮电大学校园内开展LTE网络现场道路测试，
+                    完成测试数据记录、网络问题分析与结果整理。
+                  </p>
+                </div>
+              </section>
+
+              <section class="phase-card">
+                <div class="phase-index">02</div>
+                <div>
+                  <div class="phase-date">2026.01.17 — 01.23</div>
+                  <h4>5G NR网络配置文件编制</h4>
+                  <p>
+                    将配置任务从单小区实验级方案扩展至北京动物园园区级
+                    三扇区、三小区工程级配置，并完成配置检查与质量审核。
+                  </p>
+                </div>
+              </section>
+            </div>
+
+            <div class="work-result">
+              <strong>实习成果</strong>
+              <span>全部预定任务均按计划完成，过程推进顺利，交付结果符合质量要求 ✦</span>
+            </div>
           </article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="honors">
-      <div class="container">
-        <h2>获奖与荣誉</h2>
-        <ul>
-          <li>第十六届全国大学生数学竞赛三等奖</li>
-          <li>全国大学生英语竞赛三等奖（2023、2024）</li>
-          <li>北京邮电大学校级奖学金（2023、2024）</li>
-          <li>北京邮电大学优秀共青团员（2024、2025）</li>
-        </ul>
-      </div>
-    </section>
+      <section class="section" id="campus">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Campus Experience</h2>
+            <p>校园组织与学生工作经历</p>
+          </div>
 
-    <section id="contact">
-      <div class="container">
-        <h2>联系方式</h2>
-        <p>
-          Email：<a href="mailto:2022213067@bupt.cn">2022213067@bupt.cn</a>
-        </p>
-        <p class="muted">为保护隐私，建议不要在公开主页展示手机号和微信号。</p>
-      </div>
-    </section>
-  </main>
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="timeline-date">2023.09 — 2026.07</div>
+              <div class="timeline-content">
+                <h3>北京邮电大学2022215102团支部</h3>
+                <p>宣传委员，负责团支部宣传、内容整理与相关协作工作。</p>
+              </div>
+            </article>
 
-  <footer>
-    <div class="container">
-      © <span id="year"></span> Wei Ronghan. Built with GitHub Pages.
-    </div>
-  </footer>
+            <article class="timeline-item">
+              <div class="timeline-date">2022.09 — 2023.09</div>
+              <div class="timeline-content">
+                <h3>北京邮电大学国际学院文艺部</h3>
+                <p>部员，参与学院文艺活动的筹备与组织工作。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-soft" id="contact">
+        <div class="container">
+          <div class="contact-box">
+            <div>
+              <h2>Contact</h2>
+              <p>
+                欢迎通过邮箱与我交流通信工程、信号处理、软件开发和嵌入式系统等相关内容。
+              </p>
+            </div>
+
+            <div class="contact-links">
+              <a class="contact-link" href="mailto:weironghan2005@qq.com">
+                Email · weironghan2005@qq.com
+              </a>
+              <a
+                class="contact-link"
+                href="https://github.com/Ho-cold"
+                target="_blank"
+                rel="noreferrer"
+              >
+                GitHub · Ho-cold
+              </a>
+              <a class="contact-link" href="resume-zh.docx" download>
+                Download CV · 中文简历
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="news">
+        <div class="container">
+          <div class="section-heading">
+            <h2>News</h2>
+            <p>记录学习、项目和个人阶段性动态</p>
+          </div>
+
+          <!--
+            增加新闻的方法：
+            复制一个 news-item，然后修改 time 和后面的文字即可。
+          -->
+          <div class="news-list">
+            <article class="news-item">
+              <time datetime="2026-06-25">2026.06.25</time>
+              <strong>从北京邮电大学国际学院毕业 <span>✦</span></strong>
+            </article>
+
+            <article class="news-item">
+              <time datetime="2026-01-30">2026.01.30</time>
+              <strong>完成北京中兴协力实验室专业实习，担任质量总监</strong>
+            </article>
+
+            <article class="news-item">
+              <time datetime="2025">2025</time>
+              <strong>获得2025年度国家奖学金</strong>
+            </article>
+
+            <article class="news-item">
+              <time datetime="2024">2024</time>
+              <strong>获得第十六届全国大学生数学竞赛三等奖</strong>
+            </article>
+
+            <article class="news-item">
+              <time datetime="2023">2023–2024</time>
+              <strong>连续两年获得全国大学生英语竞赛三等奖</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      © <span id="year"></span> Ronghan Wei · Good luck ✦
+    </footer>
+  </div>
 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
